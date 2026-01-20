@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #fff;
+    padding: 80px 40px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: 28% 45% 22%; 
+    gap: 60px;
+    max-width: 1600px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.product-info {
+    max-width: 350px;
+}
+
+.category {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #888;
+    margin-bottom: 20px;
+    display: block;
+    opacity: 0.7;
+    color: var(--Text, #402C22);
+    font-family: Inter;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+.product-title {
+    color: var(--Text, #402C22);
+    font-family: Optima;
+    font-size: 63px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 106%;
+    letter-spacing: -1.26px;
+}
+
+.specs-list {
+    border-top: 1px solid #ddd;
+}
+
+.spec-item {
+    border-bottom: 1px solid #ddd;
+    color: var(--Text, #402C22);
+    font-family: "Optima nova LT Pro";
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 122%;
+    letter-spacing: -0.44px;
+}
+
+.spec-header {
+    display: flex;
+    color: var(--Text, #402C22);
+    justify-content: space-between;
+    font-family: "Optima nova LT Pro";
+    padding: 20px 0;
+    font-weight: 400;
+    line-height: 122%;
+    font-size: 22px;
+    cursor: pointer;
+    letter-spacing: -0.44px;
+}
+
+.spec-content {
+    color: var(--Text, #402C22);
+    font-family: Inter;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 23px;
+    
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.side-image {
+    padding-top: 20px;
+}
+
+@media (max-width: 1100px) {
+    .product-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .product-info {
+        max-width: 100%;
+    }
+}
